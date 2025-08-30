@@ -1,0 +1,9 @@
+.\objects\i2c.o: HARDWARE\i2c.c
+.\objects\i2c.o: HARDWARE\i2c.h
+.\objects\i2c.o: .\CMSIS\stm32f10x.h
+.\objects\i2c.o: .\CMSIS\core_cm3.h
+.\objects\i2c.o: D:\open\keil_arm\ARM\ARM_MDK_5\Bin\..\include\stdint.h
+.\objects\i2c.o: .\CMSIS\system_stm32f10x.h
+.\objects\i2c.o: .\SYSTEM\Sys.h
+.\objects\i2c.o: .\SYSTEM\delay.h
+.\objects\i2c.o: D:\open\keil_arm\ARM\ARM_MDK_5\Bin\..\include\stddef.h

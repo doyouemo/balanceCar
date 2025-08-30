@@ -1,0 +1,9 @@
+.\objects\mpuiic.o: HARDWARE\mpuiic.c
+.\objects\mpuiic.o: HARDWARE\mpuiic.h
+.\objects\mpuiic.o: .\SYSTEM\Sys.h
+.\objects\mpuiic.o: .\CMSIS\stm32f10x.h
+.\objects\mpuiic.o: .\CMSIS\core_cm3.h
+.\objects\mpuiic.o: D:\open\keil_arm\ARM\ARM_MDK_5\Bin\..\include\stdint.h
+.\objects\mpuiic.o: .\CMSIS\system_stm32f10x.h
+.\objects\mpuiic.o: .\SYSTEM\delay.h
+.\objects\mpuiic.o: HARDWARE\Usart.h

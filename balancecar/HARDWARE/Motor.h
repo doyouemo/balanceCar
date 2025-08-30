@@ -1,0 +1,24 @@
+#ifndef __MOTOR_H
+#define __MOTOR_H
+
+#include "stm32f10x.h"
+
+/**
+TB6612	
+PWMA	STM32-PA7
+PWMB	STM32-PA6
+AIN2	STM32-PB5
+AIN1	STM32-PB6
+BIN1	STM32-PB7
+BIN2	STM32-PB8
+STBY	5V
+VCC	5V
+VM	12V
+GND	GND
+**/
+
+void MOTOR_GPIO_Init(void);
+void Set_Car_PWM(int PWM1, int PWM2);
+
+#endif
+

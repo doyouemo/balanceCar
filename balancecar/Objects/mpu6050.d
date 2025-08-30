@@ -1,0 +1,9 @@
+.\objects\mpu6050.o: HARDWARE\Mpu6050.c
+.\objects\mpu6050.o: HARDWARE\Mpu6050.h
+.\objects\mpu6050.o: .\CMSIS\stm32f10x.h
+.\objects\mpu6050.o: .\CMSIS\core_cm3.h
+.\objects\mpu6050.o: D:\open\keil_arm\ARM\ARM_MDK_5\Bin\..\include\stdint.h
+.\objects\mpu6050.o: .\CMSIS\system_stm32f10x.h
+.\objects\mpu6050.o: HARDWARE\i2c.h
+.\objects\mpu6050.o: .\SYSTEM\Sys.h
+.\objects\mpu6050.o: .\SYSTEM\delay.h

@@ -1,0 +1,11 @@
+.\objects\usart.o: HARDWARE\Usart.c
+.\objects\usart.o: HARDWARE\Usart.h
+.\objects\usart.o: .\CMSIS\stm32f10x.h
+.\objects\usart.o: .\CMSIS\core_cm3.h
+.\objects\usart.o: D:\open\keil_arm\ARM\ARM_MDK_5\Bin\..\include\stdint.h
+.\objects\usart.o: .\CMSIS\system_stm32f10x.h
+.\objects\usart.o: D:\open\keil_arm\ARM\ARM_MDK_5\Bin\..\include\string.h
+.\objects\usart.o: .\SYSTEM\Delay.h
+.\objects\usart.o: .\HARDWARE\Mpu6050.h
+.\objects\usart.o: .\HARDWARE\i2c.h
+.\objects\usart.o: .\SYSTEM\Sys.h

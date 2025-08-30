@@ -1,0 +1,12 @@
+.\objects\main.o: User\main.c
+.\objects\main.o: .\CMSIS\stm32f10x.h
+.\objects\main.o: .\CMSIS\core_cm3.h
+.\objects\main.o: D:\open\keil_arm\ARM\ARM_MDK_5\Bin\..\include\stdint.h
+.\objects\main.o: .\CMSIS\system_stm32f10x.h
+.\objects\main.o: .\HARDWARE\Led.h
+.\objects\main.o: .\HARDWARE\mpu6050.h
+.\objects\main.o: .\HARDWARE\i2c.h
+.\objects\main.o: .\SYSTEM\Sys.h
+.\objects\main.o: .\HARDWARE\usart.h
+.\objects\main.o: .\SYSTEM\delay.h
+.\objects\main.o: D:\open\keil_arm\ARM\ARM_MDK_5\Bin\..\include\stdio.h

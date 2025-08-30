@@ -1,0 +1,103 @@
+Dependencies for Project 'code', Target 'code': (DO NOT MODIFY !)
+CompilerVersion: 5060528::V5.06 update 5 (build 528)::.\ARM_MDK_5
+F (.\User\main.c)(0x68B326B7)(--c99 --gnu -c --cpu Cortex-M3 -D__EVAL -g -O0 --apcs=interwork --split_sections -I .\User -I .\CMSIS -I .\HARDWARE -I .\User\Inc -I .\SYSTEM -I .\Balance -I .\HAL-ID:\open\keil_pack\Keil\STM32F1xx_DFP\2.4.1\Device\Include-D__UVISION_VERSION="542" -DSTM32F10X_MD -DSTM32F10X_MD-o .\objects\main.o --omf_browse .\objects\main.crf --depend .\objects\main.d)
+I (.\CMSIS\stm32f10x.h)(0x68553037)
+I (.\CMSIS\core_cm3.h)(0x61605444)
+I (D:\open\keil_arm\ARM\ARM_MDK_5\include\stdint.h)(0x588BD7A4)
+I (.\CMSIS\system_stm32f10x.h)(0x68553037)
+I (.\HARDWARE\Led.h)(0x68B05C42)
+I (.\HARDWARE\mpu6050.h)(0x68B2DC26)
+I (.\HARDWARE\i2c.h)(0x68B2DC26)
+I (.\SYSTEM\Sys.h)(0x68B304BA)
+I (.\HARDWARE\usart.h)(0x68AA288D)
+I (.\SYSTEM\delay.h)(0x68B0834F)
+I (D:\open\keil_arm\ARM\ARM_MDK_5\include\stdio.h)(0x588BD7A4)
+F (.\CMSIS\core_cm3.c)(0x61605444)(--c99 --gnu -c --cpu Cortex-M3 -D__EVAL -g -O0 --apcs=interwork --split_sections -I .\User -I .\CMSIS -I .\HARDWARE -I .\User\Inc -I .\SYSTEM -I .\Balance -I .\HAL-ID:\open\keil_pack\Keil\STM32F1xx_DFP\2.4.1\Device\Include-D__UVISION_VERSION="542" -DSTM32F10X_MD -DSTM32F10X_MD-o .\objects\core_cm3.o --omf_browse .\objects\core_cm3.crf --depend .\objects\core_cm3.d)
+I (D:\open\keil_arm\ARM\ARM_MDK_5\include\stdint.h)(0x588BD7A4)
+F (.\CMSIS\core_cm3.h)(0x61605444)()
+F (.\CMSIS\startup_stm32f10x_md.s)(0x68B3074D)(--cpu Cortex-M3 --pd "__EVAL SETA 1" -g --apcs=interwork -ID:\open\keil_pack\Keil\STM32F1xx_DFP\2.4.1\Device\Include--pd "__UVISION_VERSION SETA 542" --pd "STM32F10X_MD SETA 1"--list .\listings\startup_stm32f10x_md.lst --xref -o .\objects\startup_stm32f10x_md.o --depend .\objects\startup_stm32f10x_md.d)
+F (.\CMSIS\stm32f10x.h)(0x68553037)()
+F (.\CMSIS\stm32f10x_conf.h)(0x68553039)()
+F (.\CMSIS\stm32f10x_it.c)(0x68553039)(--c99 --gnu -c --cpu Cortex-M3 -D__EVAL -g -O0 --apcs=interwork --split_sections -I .\User -I .\CMSIS -I .\HARDWARE -I .\User\Inc -I .\SYSTEM -I .\Balance -I .\HAL-ID:\open\keil_pack\Keil\STM32F1xx_DFP\2.4.1\Device\Include-D__UVISION_VERSION="542" -DSTM32F10X_MD -DSTM32F10X_MD-o .\objects\stm32f10x_it.o --omf_browse .\objects\stm32f10x_it.crf --depend .\objects\stm32f10x_it.d)
+I (CMSIS\stm32f10x_it.h)(0x68553039)
+I (CMSIS\stm32f10x.h)(0x68553037)
+I (CMSIS\core_cm3.h)(0x61605444)
+I (D:\open\keil_arm\ARM\ARM_MDK_5\include\stdint.h)(0x588BD7A4)
+I (CMSIS\system_stm32f10x.h)(0x68553037)
+F (.\CMSIS\stm32f10x_it.h)(0x68553039)()
+F (.\CMSIS\system_stm32f10x.c)(0x68553039)(--c99 --gnu -c --cpu Cortex-M3 -D__EVAL -g -O0 --apcs=interwork --split_sections -I .\User -I .\CMSIS -I .\HARDWARE -I .\User\Inc -I .\SYSTEM -I .\Balance -I .\HAL-ID:\open\keil_pack\Keil\STM32F1xx_DFP\2.4.1\Device\Include-D__UVISION_VERSION="542" -DSTM32F10X_MD -DSTM32F10X_MD-o .\objects\system_stm32f10x.o --omf_browse .\objects\system_stm32f10x.crf --depend .\objects\system_stm32f10x.d)
+I (CMSIS\stm32f10x.h)(0x68553037)
+I (CMSIS\core_cm3.h)(0x61605444)
+I (D:\open\keil_arm\ARM\ARM_MDK_5\include\stdint.h)(0x588BD7A4)
+I (CMSIS\system_stm32f10x.h)(0x68553037)
+F (.\CMSIS\system_stm32f10x.h)(0x68553037)()
+F (.\SYSTEM\Delay.c)(0x68B3013A)(--c99 --gnu -c --cpu Cortex-M3 -D__EVAL -g -O0 --apcs=interwork --split_sections -I .\User -I .\CMSIS -I .\HARDWARE -I .\User\Inc -I .\SYSTEM -I .\Balance -I .\HAL-ID:\open\keil_pack\Keil\STM32F1xx_DFP\2.4.1\Device\Include-D__UVISION_VERSION="542" -DSTM32F10X_MD -DSTM32F10X_MD-o .\objects\delay.o --omf_browse .\objects\delay.crf --depend .\objects\delay.d)
+I (SYSTEM\delay.h)(0x68B0834F)
+I (.\CMSIS\stm32f10x.h)(0x68553037)
+I (.\CMSIS\core_cm3.h)(0x61605444)
+I (D:\open\keil_arm\ARM\ARM_MDK_5\include\stdint.h)(0x588BD7A4)
+I (.\CMSIS\system_stm32f10x.h)(0x68553037)
+F (.\SYSTEM\Sys.c)(0x68B3187A)(--c99 --gnu -c --cpu Cortex-M3 -D__EVAL -g -O0 --apcs=interwork --split_sections -I .\User -I .\CMSIS -I .\HARDWARE -I .\User\Inc -I .\SYSTEM -I .\Balance -I .\HAL-ID:\open\keil_pack\Keil\STM32F1xx_DFP\2.4.1\Device\Include-D__UVISION_VERSION="542" -DSTM32F10X_MD -DSTM32F10X_MD-o .\objects\sys.o --omf_browse .\objects\sys.crf --depend .\objects\sys.d)
+I (SYSTEM\Sys.h)(0x68B304BA)
+I (.\CMSIS\stm32f10x.h)(0x68553037)
+I (.\CMSIS\core_cm3.h)(0x61605444)
+I (D:\open\keil_arm\ARM\ARM_MDK_5\include\stdint.h)(0x588BD7A4)
+I (.\CMSIS\system_stm32f10x.h)(0x68553037)
+I (D:\open\keil_arm\ARM\ARM_MDK_5\include\stdio.h)(0x588BD7A4)
+I (.\HARDWARE\usart.h)(0x68AA288D)
+F (.\SYSTEM\Delay.h)(0x68B0834F)()
+F (.\SYSTEM\Sys.h)(0x68B304BA)()
+F (.\HARDWARE\Led.c)(0x68A177D4)(--c99 --gnu -c --cpu Cortex-M3 -D__EVAL -g -O0 --apcs=interwork --split_sections -I .\User -I .\CMSIS -I .\HARDWARE -I .\User\Inc -I .\SYSTEM -I .\Balance -I .\HAL-ID:\open\keil_pack\Keil\STM32F1xx_DFP\2.4.1\Device\Include-D__UVISION_VERSION="542" -DSTM32F10X_MD -DSTM32F10X_MD-o .\objects\led.o --omf_browse .\objects\led.crf --depend .\objects\led.d)
+I (HARDWARE\led.h)(0x68B05C42)
+I (.\CMSIS\stm32f10x.h)(0x68553037)
+I (.\CMSIS\core_cm3.h)(0x61605444)
+I (D:\open\keil_arm\ARM\ARM_MDK_5\include\stdint.h)(0x588BD7A4)
+I (.\CMSIS\system_stm32f10x.h)(0x68553037)
+F (.\HARDWARE\Led.h)(0x68B05C42)()
+F (.\HARDWARE\Mpu6050.c)(0x68B322AF)(--c99 --gnu -c --cpu Cortex-M3 -D__EVAL -g -O0 --apcs=interwork --split_sections -I .\User -I .\CMSIS -I .\HARDWARE -I .\User\Inc -I .\SYSTEM -I .\Balance -I .\HAL-ID:\open\keil_pack\Keil\STM32F1xx_DFP\2.4.1\Device\Include-D__UVISION_VERSION="542" -DSTM32F10X_MD -DSTM32F10X_MD-o .\objects\mpu6050.o --omf_browse .\objects\mpu6050.crf --depend .\objects\mpu6050.d)
+I (HARDWARE\Mpu6050.h)(0x68B2DC26)
+I (.\CMSIS\stm32f10x.h)(0x68553037)
+I (.\CMSIS\core_cm3.h)(0x61605444)
+I (D:\open\keil_arm\ARM\ARM_MDK_5\include\stdint.h)(0x588BD7A4)
+I (.\CMSIS\system_stm32f10x.h)(0x68553037)
+I (HARDWARE\i2c.h)(0x68B2DC26)
+I (.\SYSTEM\Sys.h)(0x68B304BA)
+I (.\SYSTEM\delay.h)(0x68B0834F)
+F (.\HARDWARE\Mpu6050.h)(0x68B2DC26)()
+F (.\HARDWARE\Usart.c)(0x68AA284C)(--c99 --gnu -c --cpu Cortex-M3 -D__EVAL -g -O0 --apcs=interwork --split_sections -I .\User -I .\CMSIS -I .\HARDWARE -I .\User\Inc -I .\SYSTEM -I .\Balance -I .\HAL-ID:\open\keil_pack\Keil\STM32F1xx_DFP\2.4.1\Device\Include-D__UVISION_VERSION="542" -DSTM32F10X_MD -DSTM32F10X_MD-o .\objects\usart.o --omf_browse .\objects\usart.crf --depend .\objects\usart.d)
+I (HARDWARE\Usart.h)(0x68AA288D)
+I (.\CMSIS\stm32f10x.h)(0x68553037)
+I (.\CMSIS\core_cm3.h)(0x61605444)
+I (D:\open\keil_arm\ARM\ARM_MDK_5\include\stdint.h)(0x588BD7A4)
+I (.\CMSIS\system_stm32f10x.h)(0x68553037)
+I (D:\open\keil_arm\ARM\ARM_MDK_5\include\string.h)(0x588BD7A4)
+I (.\SYSTEM\Delay.h)(0x68B0834F)
+I (.\HARDWARE\Mpu6050.h)(0x68B2DC26)
+I (.\HARDWARE\i2c.h)(0x68B2DC26)
+I (.\SYSTEM\Sys.h)(0x68B304BA)
+F (.\HARDWARE\Usart.h)(0x68AA288D)()
+F (.\HARDWARE\Motor.c)(0x68ADCB42)(--c99 --gnu -c --cpu Cortex-M3 -D__EVAL -g -O0 --apcs=interwork --split_sections -I .\User -I .\CMSIS -I .\HARDWARE -I .\User\Inc -I .\SYSTEM -I .\Balance -I .\HAL-ID:\open\keil_pack\Keil\STM32F1xx_DFP\2.4.1\Device\Include-D__UVISION_VERSION="542" -DSTM32F10X_MD -DSTM32F10X_MD-o .\objects\motor.o --omf_browse .\objects\motor.crf --depend .\objects\motor.d)
+I (HARDWARE\Motor.h)(0x68A5EEFB)
+I (.\CMSIS\stm32f10x.h)(0x68553037)
+I (.\CMSIS\core_cm3.h)(0x61605444)
+I (D:\open\keil_arm\ARM\ARM_MDK_5\include\stdint.h)(0x588BD7A4)
+I (.\CMSIS\system_stm32f10x.h)(0x68553037)
+I (.\SYSTEM\Sys.h)(0x68B304BA)
+F (.\HARDWARE\Motor.h)(0x68A5EEFB)()
+F (.\HARDWARE\Timer.c)(0x68A98A0C)(--c99 --gnu -c --cpu Cortex-M3 -D__EVAL -g -O0 --apcs=interwork --split_sections -I .\User -I .\CMSIS -I .\HARDWARE -I .\User\Inc -I .\SYSTEM -I .\Balance -I .\HAL-ID:\open\keil_pack\Keil\STM32F1xx_DFP\2.4.1\Device\Include-D__UVISION_VERSION="542" -DSTM32F10X_MD -DSTM32F10X_MD-o .\objects\timer.o --omf_browse .\objects\timer.crf --depend .\objects\timer.d)
+I (HARDWARE\Timer.h)(0x68A988EB)
+I (.\CMSIS\stm32f10x.h)(0x68553037)
+I (.\CMSIS\core_cm3.h)(0x61605444)
+I (D:\open\keil_arm\ARM\ARM_MDK_5\include\stdint.h)(0x588BD7A4)
+I (.\CMSIS\system_stm32f10x.h)(0x68553037)
+F (.\HARDWARE\Timer.h)(0x68A988EB)()
+F (.\HARDWARE\i2c.c)(0x68B2E6F8)(--c99 --gnu -c --cpu Cortex-M3 -D__EVAL -g -O0 --apcs=interwork --split_sections -I .\User -I .\CMSIS -I .\HARDWARE -I .\User\Inc -I .\SYSTEM -I .\Balance -I .\HAL-ID:\open\keil_pack\Keil\STM32F1xx_DFP\2.4.1\Device\Include-D__UVISION_VERSION="542" -DSTM32F10X_MD -DSTM32F10X_MD-o .\objects\i2c.o --omf_browse .\objects\i2c.crf --depend .\objects\i2c.d)
+I (HARDWARE\i2c.h)(0x68B2DC26)
+I (.\CMSIS\stm32f10x.h)(0x68553037)
+I (.\CMSIS\core_cm3.h)(0x61605444)
+I (D:\open\keil_arm\ARM\ARM_MDK_5\include\stdint.h)(0x588BD7A4)
+I (.\CMSIS\system_stm32f10x.h)(0x68553037)
+I (.\SYSTEM\Sys.h)(0x68B304BA)
+I (.\SYSTEM\delay.h)(0x68B0834F)
+I (D:\open\keil_arm\ARM\ARM_MDK_5\include\stddef.h)(0x588BD7A4)
+F (.\HARDWARE\i2c.h)(0x68B2DC26)()
